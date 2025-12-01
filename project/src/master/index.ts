@@ -10,7 +10,7 @@ import { routes as reportFuelSalesRoutes } from './report-fuel-sales/routes';
 import { routes as penyesuaianBarangRoutes } from './penyesuaianbarang/routes';
 import { routes as inputdataRoutes } from './inputdata/routes';
 import { routes as tankdevRoutes } from './tankdev/routes';
-import { routes as totalisatorRoutes } from './totalisator/routes';
+// import { routes as totalisatorRoutes } from './totalisator/routes';
 import { routes as devorderRoutes } from './devorder/routes';
 import { routes as absensiPegawaiRoutes } from './absensi/routes';
 import { routes as auditLogRoutes } from './audit/routes';
@@ -31,7 +31,7 @@ export const routes = [
     ...(penyesuaianBarangRoutes ?? []),
     ...(inputdataRoutes ?? []),
     ...(tankdevRoutes ?? []),
-    ...(totalisatorRoutes ?? []),
+    // ...(totalisatorRoutes ?? []),
     ...(devorderRoutes ?? []),
     ...(absensiPegawaiRoutes ?? []),
     ...(auditLogRoutes ?? []),
